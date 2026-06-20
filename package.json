@@ -1,0 +1,12 @@
+{
+  "name": "docucraft-starter",
+  "version": "0.1.0",
+  "description": "Template repo showing DocuCraft PR auto-descriptions",
+  "private": true,
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
